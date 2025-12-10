@@ -1,0 +1,185 @@
+/* General Styles */
+body {
+  font-family: Times New Roman;
+  margin: 0;
+  background-color: #D5FFFF;
+  background: linear-gradient(to bottom right, #D5FFFF, #5D88BB) ;
+  color: #333;
+}
+
+header {
+  background-color: ;
+  color: #4169E1;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  text-align: center;
+  margin: 15px;
+}
+
+
+
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #02CCFE;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #4169E1;
+}
+
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 85%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+img {
+  width: 600px;
+  height: 390px;
+  margin: 8px ;
+  border-radius: 6px;
+}
+
+
+
+#Betsy Flores Resume 1 {
+    width: ;
+    height: ;
+}
+
+/* Videos Section */
+.media {
+  margin-top: 20px;
+}
+
+.video-block {
+  margin-bottom: 24px;
+}
+
+.video-block h3 {
+  color: #E5679B;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+video {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+
+
+
+
+form input, form button {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #0066cc;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #004c99;
+}
+
+footer {
+  background-color: ;
+  color: #00008B;
+  text-align: center;
+  padding: 15px;
+}
+
+
+.container {
+	display: flex;
+	flex-direction: row; 
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+	align-content: center;
+	gap: 1em; 
+	
+}
+
+.item-1 {
+	font-size: ;
+	
+}
+
+.item-3 {
+	flex-grow: ;
+	flex-shrink: ;
+	flex-basis: ;
+	flex: ;
+	align-self: ;
+	order: ;
+	
+}
+
+
+/* Desktops */
+@media (max-width: 1440px) {
+	
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+	
+}
+
+/* Phones */
+@media (max-width: 600px)
+@media (min-width: 600px){
+	
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+p{
+	font-size: 1em;
+	
+}
+
+.box{
+	padding: 1.5rem;
+	
+}
+
+
+
+
+
+
